@@ -31,10 +31,10 @@
         document.addEventListener("DOMContentLoaded", async function() {
             try {
                 const response = await fetch('/api/penjualan');
-                const data = await response.json();
+                const result = await response.json();
 
-                const labels = data.map(item => `${item.bulan} (${item.nama_barang})`);
-                const values = data.map(item => item.penjualan);
+                const labels = result.data.map(item => `${item.bulan} (${item.nama_barang})`);
+                const values = result.data.map(item => item.penjualan);
 
                 const ctx = document.getElementById('penjualanChart').getContext('2d');
                 new Chart(ctx, {

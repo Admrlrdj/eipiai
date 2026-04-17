@@ -10,5 +10,5 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 
-Route::get('/api/penjualan', [ApiPenjualanController::class, 'index']);
-Route::get('/api/penjualan/chart', [PenjualanController::class, 'getChartData']);
+Route::get('/penjualan', [ApiPenjualanController::class, 'index']);
+Route::get('/penjualan/chart', [PenjualanController::class, 'getChartData']);
