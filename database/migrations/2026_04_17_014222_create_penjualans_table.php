@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('tabel_penjualan', function (Blueprint $table) {
             $table->id();
             $table->string('nama_barang');
-            $table->string('bulan');
+            $table->string('bulan'); // Contoh: Januari, Februari
             $table->integer('penjualan');
             $table->timestamps();
         });
